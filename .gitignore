@@ -1,0 +1,39 @@
+# Ignore compiled output files
+*.o
+*.a
+*.so
+*.dll
+
+# Ignore temporary files and editor backups
+*~
+*.bak
+*.tmp
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+
+# Ignore logs and database files
+*.log
+*.sqlite3
+/logs/
+
+# Ignore build directories and dependency caches
+/node_modules/
+/build/
+/dist/
+target/ # Maven/Gradle output
+
+# Ignore environment variables and sensitive data
+.env
+config.local.js
+secrets.json
+
+# Ignore IDE-specific files and folders
+.idea/ # IntelliJ IDEA
+.vscode/ # VS Code
+*.iml # IntelliJ IDEA module files
+
+# Ignore generated documentation
+/docs/html/
+
+# Exceptions: do not ignore specific files that would otherwise be ignored
+!important.log
